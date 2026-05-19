@@ -1,0 +1,6 @@
+flask
+gunicorn
+pandas
+rapidfuzz
+numpy
+scikit-learn
